@@ -1,0 +1,528 @@
+{
+  "base_url": "https://dxnielleadpages.github.io/scaily-assets/",
+  "fallback_url": "https://raw.githubusercontent.com/dxnielleadpages/scaily-assets/main/",
+  "version": "1.0",
+  "date": "2026-12-07",
+  "groups": {
+    "brand": {
+      "description": "Marke (Icon, Logo, Bild von scaily.net)",
+      "files": [
+        {
+          "path": "brand/Qa45ZSFQgbaodA7amG47bxMUISg.avif",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/brand/Qa45ZSFQgbaodA7amG47bxMUISg.avif",
+          "bytes": 15782
+        },
+        {
+          "path": "brand/scaily-icon-cream.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/brand/scaily-icon-cream.png",
+          "bytes": 89341
+        },
+        {
+          "path": "brand/scaily-logo-drive.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/brand/scaily-logo-drive.png",
+          "bytes": 1300993
+        }
+      ]
+    },
+    "logos/mask": {
+      "description": "Kundenlogos als Maske (weiß auf transparent), für mask-image + Einfärben, immer contain",
+      "files": [
+        {
+          "path": "logos/mask/4creatives.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/4creatives.png",
+          "bytes": 12822
+        },
+        {
+          "path": "logos/mask/blooma-balance.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/blooma-balance.png",
+          "bytes": 20760
+        },
+        {
+          "path": "logos/mask/delta-dreieck.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/delta-dreieck.png",
+          "bytes": 2643
+        },
+        {
+          "path": "logos/mask/health-routine.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/health-routine.png",
+          "bytes": 24290
+        },
+        {
+          "path": "logos/mask/lautux.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/lautux.png",
+          "bytes": 12036
+        },
+        {
+          "path": "logos/mask/medicross.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/medicross.png",
+          "bytes": 11666
+        },
+        {
+          "path": "logos/mask/nude-cosmetics.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/nude-cosmetics.png",
+          "bytes": 10675
+        },
+        {
+          "path": "logos/mask/omgn.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/omgn.png",
+          "bytes": 13637
+        },
+        {
+          "path": "logos/mask/onors.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/onors.png",
+          "bytes": 1542
+        },
+        {
+          "path": "logos/mask/ortholife.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/ortholife.png",
+          "bytes": 13106
+        },
+        {
+          "path": "logos/mask/pfoties.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/pfoties.png",
+          "bytes": 16786
+        },
+        {
+          "path": "logos/mask/sheko.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/sheko.png",
+          "bytes": 16940
+        },
+        {
+          "path": "logos/mask/vitamino.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/vitamino.png",
+          "bytes": 13935
+        },
+        {
+          "path": "logos/mask/wagwise.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/wagwise.png",
+          "bytes": 21377
+        },
+        {
+          "path": "logos/mask/winnas.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/mask/winnas.png",
+          "bytes": 15747
+        }
+      ]
+    },
+    "logos/color": {
+      "description": "Kundenlogos in Originalfarben auf transparent (nur Review)",
+      "files": [
+        {
+          "path": "logos/color/4creatives.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/4creatives.png",
+          "bytes": 41820
+        },
+        {
+          "path": "logos/color/blooma-balance.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/blooma-balance.png",
+          "bytes": 77239
+        },
+        {
+          "path": "logos/color/delta-dreieck.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/delta-dreieck.png",
+          "bytes": 21213
+        },
+        {
+          "path": "logos/color/health-routine.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/health-routine.png",
+          "bytes": 77713
+        },
+        {
+          "path": "logos/color/lautux.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/lautux.png",
+          "bytes": 37963
+        },
+        {
+          "path": "logos/color/medicross.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/medicross.png",
+          "bytes": 37978
+        },
+        {
+          "path": "logos/color/nude-cosmetics.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/nude-cosmetics.png",
+          "bytes": 35113
+        },
+        {
+          "path": "logos/color/omgn.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/omgn.png",
+          "bytes": 32533
+        },
+        {
+          "path": "logos/color/onors.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/onors.png",
+          "bytes": 12448
+        },
+        {
+          "path": "logos/color/ortholife.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/ortholife.png",
+          "bytes": 39158
+        },
+        {
+          "path": "logos/color/pfoties.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/pfoties.png",
+          "bytes": 40999
+        },
+        {
+          "path": "logos/color/sheko.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/sheko.png",
+          "bytes": 70637
+        },
+        {
+          "path": "logos/color/vitamino.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/vitamino.png",
+          "bytes": 42070
+        },
+        {
+          "path": "logos/color/wagwise.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/wagwise.png",
+          "bytes": 69681
+        },
+        {
+          "path": "logos/color/winnas.png",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/logos/color/winnas.png",
+          "bytes": 57367
+        }
+      ]
+    },
+    "loops": {
+      "description": "Kurze stumme Loops fürs Hero-Fließband (mp4/webm)",
+      "files": [
+        {
+          "path": "loops/format-01-ai-avatar.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-01-ai-avatar.mp4",
+          "bytes": 58602
+        },
+        {
+          "path": "loops/format-01-ai-avatar.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-01-ai-avatar.webm",
+          "bytes": 67736
+        },
+        {
+          "path": "loops/format-02-ai-ugc.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-02-ai-ugc.mp4",
+          "bytes": 49298
+        },
+        {
+          "path": "loops/format-02-ai-ugc.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-02-ai-ugc.webm",
+          "bytes": 47571
+        },
+        {
+          "path": "loops/format-03-ai-animation.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-03-ai-animation.mp4",
+          "bytes": 162777
+        },
+        {
+          "path": "loops/format-03-ai-animation.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-03-ai-animation.webm",
+          "bytes": 241555
+        },
+        {
+          "path": "loops/format-04-zack-d-films.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-04-zack-d-films.mp4",
+          "bytes": 83214
+        },
+        {
+          "path": "loops/format-04-zack-d-films.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-04-zack-d-films.webm",
+          "bytes": 91655
+        },
+        {
+          "path": "loops/format-05-cartoon.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-05-cartoon.mp4",
+          "bytes": 55847
+        },
+        {
+          "path": "loops/format-05-cartoon.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-05-cartoon.webm",
+          "bytes": 65999
+        },
+        {
+          "path": "loops/format-06-interview.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-06-interview.mp4",
+          "bytes": 78199
+        },
+        {
+          "path": "loops/format-06-interview.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-06-interview.webm",
+          "bytes": 86547
+        },
+        {
+          "path": "loops/format-07-podcast.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-07-podcast.mp4",
+          "bytes": 84584
+        },
+        {
+          "path": "loops/format-07-podcast.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-07-podcast.webm",
+          "bytes": 132101
+        },
+        {
+          "path": "loops/format-08-claymation.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-08-claymation.mp4",
+          "bytes": 89356
+        },
+        {
+          "path": "loops/format-08-claymation.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/format-08-claymation.webm",
+          "bytes": 119099
+        },
+        {
+          "path": "loops/ref-01-hunde-spielzeug.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-01-hunde-spielzeug.mp4",
+          "bytes": 139878
+        },
+        {
+          "path": "loops/ref-01-hunde-spielzeug.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-01-hunde-spielzeug.webm",
+          "bytes": 206863
+        },
+        {
+          "path": "loops/ref-02-nagelpilz.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-02-nagelpilz.mp4",
+          "bytes": 48716
+        },
+        {
+          "path": "loops/ref-02-nagelpilz.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-02-nagelpilz.webm",
+          "bytes": 52039
+        },
+        {
+          "path": "loops/ref-03-rollstuhl-gaming.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-03-rollstuhl-gaming.mp4",
+          "bytes": 107772
+        },
+        {
+          "path": "loops/ref-03-rollstuhl-gaming.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-03-rollstuhl-gaming.webm",
+          "bytes": 139041
+        },
+        {
+          "path": "loops/ref-04-whistleblower.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-04-whistleblower.mp4",
+          "bytes": 85101
+        },
+        {
+          "path": "loops/ref-04-whistleblower.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-04-whistleblower.webm",
+          "bytes": 107769
+        },
+        {
+          "path": "loops/ref-05-skelett-gehirn.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-05-skelett-gehirn.mp4",
+          "bytes": 99651
+        },
+        {
+          "path": "loops/ref-05-skelett-gehirn.webm",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/loops/ref-05-skelett-gehirn.webm",
+          "bytes": 135190
+        }
+      ]
+    },
+    "poster/web": {
+      "description": "Poster 9:16 und 16:9 als WebP (Format-Galerie fmt-*, Fließband format-*, Hero)",
+      "files": [
+        {
+          "path": "poster/web/fmt-01-mystery-ai.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-01-mystery-ai.webp",
+          "bytes": 45838
+        },
+        {
+          "path": "poster/web/fmt-02-whistleblower.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-02-whistleblower.webp",
+          "bytes": 80134
+        },
+        {
+          "path": "poster/web/fmt-03-hybrid-vsl.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-03-hybrid-vsl.webp",
+          "bytes": 68802
+        },
+        {
+          "path": "poster/web/fmt-04-trending-formate.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-04-trending-formate.webp",
+          "bytes": 37484
+        },
+        {
+          "path": "poster/web/fmt-05-ai-avatar.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-05-ai-avatar.webp",
+          "bytes": 88332
+        },
+        {
+          "path": "poster/web/fmt-06-interview.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-06-interview.webp",
+          "bytes": 42662
+        },
+        {
+          "path": "poster/web/fmt-07-ai-animation.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-07-ai-animation.webp",
+          "bytes": 19330
+        },
+        {
+          "path": "poster/web/fmt-08-ai-fernseh-show.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-08-ai-fernseh-show.webp",
+          "bytes": 38974
+        },
+        {
+          "path": "poster/web/fmt-09-song-ad.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-09-song-ad.webp",
+          "bytes": 59384
+        },
+        {
+          "path": "poster/web/fmt-10-claymation.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-10-claymation.webp",
+          "bytes": 80922
+        },
+        {
+          "path": "poster/web/fmt-11-ai-character.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/fmt-11-ai-character.webp",
+          "bytes": 53004
+        },
+        {
+          "path": "poster/web/format-01-ai-avatar.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-01-ai-avatar.webp",
+          "bytes": 86238
+        },
+        {
+          "path": "poster/web/format-02-ai-ugc.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-02-ai-ugc.webp",
+          "bytes": 66888
+        },
+        {
+          "path": "poster/web/format-03-ai-animation.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-03-ai-animation.webp",
+          "bytes": 31604
+        },
+        {
+          "path": "poster/web/format-04-zack-d-films.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-04-zack-d-films.webp",
+          "bytes": 53548
+        },
+        {
+          "path": "poster/web/format-05-cartoon.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-05-cartoon.webp",
+          "bytes": 43434
+        },
+        {
+          "path": "poster/web/format-06-interview.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-06-interview.webp",
+          "bytes": 19712
+        },
+        {
+          "path": "poster/web/format-07-podcast.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-07-podcast.webp",
+          "bytes": 118016
+        },
+        {
+          "path": "poster/web/format-08-claymation.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/format-08-claymation.webp",
+          "bytes": 57244
+        },
+        {
+          "path": "poster/web/hero-ai-first.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/hero-ai-first.webp",
+          "bytes": 35238
+        },
+        {
+          "path": "poster/web/ref-01-hunde-spielzeug.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/ref-01-hunde-spielzeug.webp",
+          "bytes": 60824
+        },
+        {
+          "path": "poster/web/ref-02-nagelpilz.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/ref-02-nagelpilz.webp",
+          "bytes": 36674
+        },
+        {
+          "path": "poster/web/ref-03-rollstuhl-gaming.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/ref-03-rollstuhl-gaming.webp",
+          "bytes": 44796
+        },
+        {
+          "path": "poster/web/ref-04-whistleblower.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/ref-04-whistleblower.webp",
+          "bytes": 83604
+        },
+        {
+          "path": "poster/web/ref-05-skelett-gehirn.webp",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/poster/web/ref-05-skelett-gehirn.webp",
+          "bytes": 46392
+        }
+      ]
+    },
+    "video": {
+      "description": "Videos H.264 (Hero-VSL, Formate, Referenzen)",
+      "files": [
+        {
+          "path": "video/format-01-ai-avatar.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-01-ai-avatar.mp4",
+          "bytes": 47135262
+        },
+        {
+          "path": "video/format-02-ai-ugc.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-02-ai-ugc.mp4",
+          "bytes": 15703930
+        },
+        {
+          "path": "video/format-03-ai-animation.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-03-ai-animation.mp4",
+          "bytes": 25156638
+        },
+        {
+          "path": "video/format-04-zack-d-films.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-04-zack-d-films.mp4",
+          "bytes": 22332117
+        },
+        {
+          "path": "video/format-05-cartoon.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-05-cartoon.mp4",
+          "bytes": 19204678
+        },
+        {
+          "path": "video/format-06-interview.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-06-interview.mp4",
+          "bytes": 23950634
+        },
+        {
+          "path": "video/format-07-podcast.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-07-podcast.mp4",
+          "bytes": 38446232
+        },
+        {
+          "path": "video/format-08-claymation.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/format-08-claymation.mp4",
+          "bytes": 18482873
+        },
+        {
+          "path": "video/hero-ai-first.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/hero-ai-first.mp4",
+          "bytes": 23074782
+        },
+        {
+          "path": "video/ref-01-hunde-spielzeug.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/ref-01-hunde-spielzeug.mp4",
+          "bytes": 15502310
+        },
+        {
+          "path": "video/ref-02-nagelpilz.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/ref-02-nagelpilz.mp4",
+          "bytes": 22693552
+        },
+        {
+          "path": "video/ref-03-rollstuhl-gaming.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/ref-03-rollstuhl-gaming.mp4",
+          "bytes": 10780315
+        },
+        {
+          "path": "video/ref-04-whistleblower.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/ref-04-whistleblower.mp4",
+          "bytes": 41285209
+        },
+        {
+          "path": "video/ref-05-skelett-gehirn.mp4",
+          "url": "https://dxnielleadpages.github.io/scaily-assets/video/ref-05-skelett-gehirn.mp4",
+          "bytes": 10032860
+        }
+      ]
+    }
+  }
+}
